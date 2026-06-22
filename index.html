@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Время Вместе | Социальный проект</title>
+  <meta
+    name="description"
+    content="Сайт социального проекта «Время Вместе» о поддержке пожилых людей, поездках в пансионат и распространении студенческого волонтерства."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="ambient ambient-three"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="На главную">
+        <div class="brand-mark" aria-hidden="true">
+          <img src="assets/illustrations/image1.png" alt="">
+        </div>
+        <div class="brand-copy">
+          <strong>Время Вместе</strong>
+          <span>Социальный студенческий проект</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        Меню
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <a href="#about">О нас</a>
+        <a href="#problem">Проблема</a>
+        <a href="#trip">Поездка</a>
+        <a href="#gallery">Фотоплёнка</a>
+        <a href="#guide">Инструкция</a>
+        <a href="#feedback">Связь</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Самый ценный подарок — это время</p>
+          <h1>Мы не можем остановить время, но можем разделить его с другим человеком.</h1>
+          <p class="lead">
+            «Время вместе» – это уникальный социальный проект, направленный на поддержку пожилых людей через живое общение, совместный досуг и творчество.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#trip">Смотреть программу поездки</a>
+            <a class="button button-secondary" href="#guide">Открыть инструкцию</a>
+          </div>
+        </div>
+
+        <div class="hero-board reveal">
+          <article class="hero-card hero-card-primary" data-parallax-depth="10">
+            <img class="hero-card-logo" src="assets/illustrations/image2.png" alt="Логотип проекта Время Вместе">
+            <div class="hero-card-copy">
+              <div class="panel-label">Слоган проекта</div>
+              <p class="hero-quote">«У нас есть время, чтобы быть вместе»</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-map" aria-labelledby="map-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow" id="map-title">НАВИГАЦИЯ</p>
+        </div>
+
+        <div class="jump-grid">
+          <a class="jump-card reveal" href="#about">
+            <span>01</span>
+            <strong>О нас</strong>
+            <p>Название, логотип и принципы проекта.</p>
+          </a>
+          <a class="jump-card reveal" href="#problem">
+            <span>02</span>
+            <strong>Социальная проблема</strong>
+            <p>Почему такие инициативы важны для пожилых людей и студентов.</p>
+          </a>
+          <a class="jump-card reveal" href="#trip">
+            <span>03</span>
+            <strong>Поездка в пансионат</strong>
+            <p>Программа встречи и структура выезда.</p>
+          </a>
+          <a class="jump-card reveal" href="#gallery">
+            <span>04</span>
+            <strong>Фотоплёнка</strong>
+            <p>Фото и видео из поездки с фильтрами и просмотром.</p>
+          </a>
+          <a class="jump-card reveal" href="#guide">
+            <span>05</span>
+            <strong>Как организовать</strong>
+            <p>Пошаговая инструкция, сценарий, идеи и рекомендации по работе с пожилыми.</p>
+          </a>
+          <a class="jump-card reveal" href="#feedback">
+            <span>06</span>
+            <strong>Обратная связь</strong>
+            <p>Комментарии участников и форма для связи.</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="section-heading reveal">
+          <p class="eyebrow">О нас</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="panel logo-panel reveal" data-parallax-depth="8">
+            <div class="panel-label">Логотип проекта</div>
+            <div class="logo-frame">
+              <img src="assets/illustrations/image1.png" alt="Логотип проекта Время Вместе">
+            </div>
+          </article>
+
+          <article class="panel reveal">
+            <div class="panel-label">Название и позиционирование</div>
+            <h3>«Время Вместе»</h3>
+            <p>
+              Социальный проект о внимании, уважении и реальных действиях. Мы создаем пространство,
+              где пожилые люди чувствуют участие и тепло, а студенты получают понятный путь в волонтерство.
+            </p>
+          </article>
+
+          <article class="panel reveal">
+            <div class="panel-label">Принципы проекта</div>
+            <ul class="check-list">
+              <li>Уважительный тон и отсутствие давления на участников.</li>
+              <li>Мягкий темп, доступные активности и крупный реквизит.</li>
+              <li>Открытость к партнерствам с площадками, кураторами и студентами.</li>
+              <li>Готовность делиться опытом и расширять идею дальше.</li>
+            </ul>
+          </article>
+
+          <article class="panel manifesto-panel reveal" data-parallax-depth="11">
+            <div class="manifesto-art">
+              <img src="assets/illustrations/image3.png" alt="Символ проекта Время Вместе">
+            </div>
+            <div class="manifesto-copy">
+              <div class="panel-label">Главная идея проекта</div>
+              <p class="manifesto-quote">Подарить пожилым людям живое общение и своё время.</p>
+              <p>
+                Даже короткая встреча может сделать день ярче, подарить радость и чувство близости.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section problem-section" id="problem">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Социальная проблема</p>
+          <h2>Почему проект нужен?</h2>
+        </div>
+
+        <div class="problem-layout">
+          <article class="panel problem-summary reveal">
+            <div class="panel-label">Контекст</div>
+            <p>
+              Для пожилых людей особенно важны не только медицинская и бытовая поддержка, но и эмоциональная
+              включенность. Обычный разговор, совместное действие, музыка и внимание снижают ощущение одиночества
+              и возвращают чувство значимости. При этом студенты часто готовы помогать, но не понимают, как
+              делать это корректно и безопасно.
+            </p>
+          </article>
+
+          <div class="problem-grid">
+            <article class="problem-card reveal">
+              <h3>Одиночество и изоляция</h3>
+              <p>
+                Даже короткая встреча с участием, разговором и совместной активностью может дать ощущение связи
+                с внешним миром и эмоциональной поддержки.
+              </p>
+            </article>
+            <article class="problem-card reveal">
+              <h3>Не каждый формат подходит</h3>
+              <p>
+                Пожилым людям важны спокойный темп, понятные инструкции, безопасные движения и отсутствие
+                соревновательного давления.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section trip-section" id="trip">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Как мы съездили в пансионат</p>
+        </div>
+
+        <div class="trip-layout">
+          <article class="panel trip-story reveal">
+            <div class="panel-label">Пост-релиз</div>
+            <h3>Время вместе: как петербургские студенты привезли весну и радость в дом пожилых людей</h3>
+            <p>25 марта команда студентов СПБГЭТУ «ЛЭТИ» в рамках социального проекта впервые приехала в пансионат «Вера | Велигонты» с развлекательной программой для проживающих. Это мероприятие стало официальным стартом проекта «Время вместе».</p>
+            <p>Ребята устроили настоящий праздник: в программе были танцы, конкурсы, спектакль и творчество вместе с пожилыми. Жители пансионата наградили студентов громкими аплодисментами и тёплыми пожеланиями.</p>
+            <p>В рамках обучения по специальности «Реклама и связи с общественностью» в СПбГЭТУ «ЛЭТИ» группа студентов проявила инициативу в решении актуальной социальной проблемы: досуг пожилых людей в пансионатах. Сегодня уход за пожилыми родственниками часто доверяют специализированным учреждениям, которые оказывают проживающим необходимый уход, питание и медицинскую помощь. Однако рутина и ограниченные возможности досуга могут усиливать чувство одиночества. Самый ценный ресурс, который можно подарить, это своё время.</p>
+            <p>Социальный проект «Время вместе» направлен на поддержку пожилых людей через живое общение, совместный досуг и творчество. Благодаря таким встречам пожилые чувствуют себя счастливее и не забывают вкус жизни. Гостевые мероприятия дарят положительные эмоции и позволяют жителям пансионатов наполнить свои сердца теплом и радостью.</p>
+            <p>Студенты из СПБГЭТУ «ЛЭТИ» оперативно собрались в команду, составили программу и организовали первый выезд в пансионат в деревню Велигонты.</p>
+            <p>Праздничное утро среды началось с хорошего настроения: проживающие повторяли за ведущими жесты весеннего тепла и озаряли друг друга улыбками. Далее последовала добрая театральная сказка «Заюшкина избушка» и танцевальный номер от ведущих под песню, знакомую многим, «Матушка Земля».</p>
+            <p>После творческих представлений студенты пригласили жителей пансионата вновь поучаствовать в активных конкурсах: пожилые люди передавали солнышко по кругу, а затем рисовали на ватмане, обводили свои ладони разными цветами, создавая яркую картину на память.</p>
+            <p>В конце гости и жители пансионата обменивались тёплыми объятиями, желали друг другу счастья и добра. Приезд студентов никого не оставил равнодушным: проживающие получили яркие позитивные эмоции, а руководство пансионата поблагодарило ребят за содействие в создании счастливой старости для проживающих.</p>
+
+            <div class="quote-card post-release-quote">
+              <div class="quote-role">Комментарий управляющей пансионата «Вера Велигонты» Веры Александровны</div>
+              <p>«Очень здорово, когда приезжают новые люди, молодые лица. Приятно смотреть на молодежь, которая заряжает энергией. Постояльцам не столько важно содержание программы, сколько движение и участие. Движение — это жизнь!»</p>
+            </div>
+
+            <p>Одним мероприятием команда студентов «ЛЭТИ» не ограничилась: инициативу решено масштабировать. Разработанная программа станет открытой основой для всех желающих — от студентов до волонтёров.</p>
+
+            <div class="post-release-organizers">
+              <div class="quote-role">Организаторы</div>
+              <p>Студенты СПБГЭТУ «ЛЭТИ»</p>
+              <p>Артеменко Дарья</p>
+              <p>Кудинова Полина</p>
+              <p>Могильная Полина</p>
+              <p>Гречихина Ольга</p>
+              <p>Попов Леонид</p>
+              <p>Атоян Артюш</p>
+            </div>
+          </article>
+
+          <div class="trip-side">
+            <article class="panel reveal">
+              <div class="panel-label">Что вошло в программу</div>
+              <ol class="timeline-list">
+                <li><span>1</span><div>Приветствие и мягкое введение: весеннее настроение, участие по желанию и спокойный старт.</div></li>
+                <li><span>2</span><div>Конкурс «Узнай настроение весны» с карточками, жестами и простыми реакциями зала.</div></li>
+                <li><span>3</span><div>Театральная сказка «Заюшкина избушка» как основной сюжетный блок встречи.</div></li>
+                <li><span>4</span><div>Танцевальный номер «Матушка Земля» как эмоциональный подарок для зрителей.</div></li>
+                <li><span>5</span><div>Конкурс «Передай солнышко» с музыкой, улыбкой и дружными аплодисментами.</div></li>
+                <li><span>6</span><div>Творческая часть на ватмане: ладошки-лучики вокруг символа проекта и общее общение.</div></li>
+                <li><span>7</span><div>Заключение, слова благодарности, фото на память и теплое прощание.</div></li>
+              </ol>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section gallery-section" id="gallery">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Галерея пансионата</p>
+          <h2>Фотоплёнка</h2>
+        </div>
+
+        <div class="gallery-collections">
+          <article class="panel gallery-story reveal">
+            <h3 class="gallery-story-title">Встреча и знакомство</h3>
+            <div class="gallery-strip" aria-label="Встреча и знакомство">
+              <button class="gallery-photo gallery-open" type="button" data-title="Встреча и знакомство" data-type="photo" data-src="assets/gallery/IMG_1734.JPG" aria-label="Открыть фото из блока Встреча и знакомство"><img src="assets/gallery/IMG_1734.JPG" alt="Встреча и знакомство" loading="lazy" decoding="async"></button>
+              <button class="gallery-photo gallery-open" type="button" data-title="Встреча и знакомство" data-type="photo" data-src="assets/gallery/IMG_1736.JPG" aria-label="Открыть фото из блока Встреча и знакомство"><img src="assets/gallery/IMG_1736.JPG" alt="Встреча и знакомство" loading="lazy" decoding="async"></button>
+              <button class="gallery-photo gallery-open" type="button" data-title="Встреча и знакомство" data-type="photo" data-src="assets/gallery/IMG_1737.JPG" aria-label="Открыть фото из блока Встреча и знакомство"><img src="assets/gallery/IMG_1737.JPG" alt="Встреча и знакомство" loading="lazy" decoding="async"></button>
+              <button class="gallery-photo gallery-open" type="button" data-title="Встреча и знакомство" data-type="photo" data-src="assets/gallery/IMG_1742.JPG" aria-label="Открыть фото из блока Встреча и знакомство"><img src="assets/gallery/IMG_1742.JPG" alt="Встреча и знакомство" loading="lazy" decoding="async"></button>
+              <button class="gallery-photo gallery-open" type="button" data-title="Встреча и знакомство" data-type="photo" data-src="assets/gallery/IMG_1743.JPG" aria-label="Открыть фото из блока Встреча и знакомство"><img src="assets/gallery/IMG_1743.JPG" alt="Встреча и знакомство" loading="lazy" decoding="async"></button>
+              <button class="gallery-photo gallery-open" type="button" data-title="Встреча и знакомство" data-type="photo" data-src="assets/gallery/IMG_1745.JPG" aria-label="Открыть фото из блока Встреча и знакомство"><img src="assets/gallery/IMG_1745.JPG" alt="Встреча и знакомство" loading="lazy" decoding="async"></button>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="section guide-section" id="guide">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Пошаговая инструкция</p>
+          <h2>КАК ОРГАНИЗОВАТЬ МЕРОПРИЯТИЕ ДЛЯ ПОЖИЛЫХ?</h2>
+        </div>
+
+        <div class="guide-layout">
+          <article class="panel instruction-panel reveal">
+            <div class="panel-label">Как действовать по шагам</div>
+            <div class="instruction-steps">
+              <div class="instruction-step">
+                <span>1</span>
+                <div>
+                  <strong>Свяжитесь с фондом, который специализируется на помощи пожилым людям.</strong>
+                  <p>Либо же можно попробовать связаться сразу напрямую с пансионатом.</p>
+                </div>
+              </div>
+              <div class="instruction-step">
+                <span>2</span>
+                <div>
+                  <strong>Разработайте программу мероприятия.</strong>
+                  <p>Следуйте советам и рекомендациям по работе с пожилыми людьми, учитывайте специфику мероприятия.</p>
+                  <p>Можете использовать идеи для конкурсов из нашего списка.</p>
+                </div>
+              </div>
+              <div class="instruction-step">
+                <span>3</span>
+                <div>
+                  <strong>Согласуйте программу мероприятия с управляющим пансионата.</strong>
+                </div>
+              </div>
+              <div class="instruction-step">
+                <span>4</span>
+                <div>
+                  <strong>Проведите мероприятие — подарите своё время пожилым!</strong>
+                  <p class="instruction-note">
+                    <strong>ВАЖНО:</strong> если вы планируете распространять фото и видео материалы с
+                    мероприятия, обязательно получите письменное согласие пожилых!!
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel reveal">
+            <div class="panel-label">Наш сценарий</div>
+            <a
+              class="scenario-link-card"
+              href="https://docs.google.com/document/d/10BZst4Ct5hFHaUQLbpWavfHISBn_a1YbUF3_GnYE6jM/edit?usp=drivesdk"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <strong>Открыть ГОТОВЫЙ СЦЕНАРИЙ</strong>
+              <span>программа мероприятия «Весна» 25.03.2026</span>
+            </a>
+            <a
+              class="scenario-link-card"
+              href="assets/docs/rekvizit-zagotovki.docx"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <strong>Открыть ЗАГОТОВКИ ДЛЯ РЕКВИЗИТА</strong>
+              <span>файл для печати и подготовки реквизита</span>
+            </a>
+          </article>
+
+          <article class="panel reveal">
+            <div class="panel-label">Каталог конкурсов и идей</div>
+            <div class="idea-grid">
+              <div class="idea-card">
+                <strong>Узнай настроение весны</strong>
+                <p>Карточки и простые жесты: похлопать, помахать, улыбнуться, приложить руку к груди.</p>
+              </div>
+              <div class="idea-card">
+                <strong>Передай солнышко</strong>
+                <p>Солнышко передается по кругу под музыку, а тот, у кого оно остается, получает теплые аплодисменты.</p>
+              </div>
+              <div class="idea-card">
+                <strong>«Заюшкина избушка»</strong>
+                <p>Полноценный театральный блок с узнаваемым сюжетом и ролями для сказочного действия.</p>
+              </div>
+              <div class="idea-card">
+                <strong>Ватман с ладошками</strong>
+                <p>Участники оставляют лучики вокруг символа проекта, а в финале команда делает общее фото.</p>
+              </div>
+              <div class="idea-card">
+                <strong>Клубок пожеланий</strong>
+                <p>Мягкий клубок ниток передаётся по кругу. Каждый, держа нить, говорит доброе пожелание соседу или всей группе. В конце образуется паутинка, символизирующая единство.</p>
+              </div>
+              <div class="idea-card">
+                <strong>Весёлые ладошки</strong>
+                <p>Участники обводят свои ладони на листе бумаги, а внутри каждый пишет или называет то, что умеет делать хорошо. Листы можно объединить в общий плакат «Наши умелые руки».</p>
+              </div>
+              <div class="idea-card">
+                <strong>Музыкальная шкатулка</strong>
+                <p>Ведущий включает короткие фрагменты песен, знакомых старшему поколению. Участники угадывают название или подпевают. Подходит для разминки и создания уютной атмосферы.</p>
+              </div>
+              <div class="idea-card">
+                <strong>Общая открытка</strong>
+                <p>На большом листе бумаги участники по очереди дорисовывают элементы одной композиции: дом, дерево, цветы, облака. Рисунок остаётся в пансионате как память о встрече.</p>
+              </div>
+              <div class="idea-card">
+                <strong>Пантомима</strong>
+                <p>Ведущий шепчет одному участнику простое действие: греет руки, поливает цветы, подметает. Тот показывает жестами, остальные отгадывают. Игра проходит в спокойном темпе, без спешки.</p>
+              </div>
+              <div class="idea-card">
+                <strong>Любимое блюдо</strong>
+                <p>Участники по очереди называют одно любимое блюдо или угощение. Ведущий записывает названия, а затем зачитывает список — получается «меню» группы, которое вызывает приятные воспоминания.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel reveal">
+            <div class="panel-label">Рекомендации по работе с пожилыми</div>
+            <div class="recommend-grid">
+              <div class="recommend-card">
+                <strong>Что делать</strong>
+                <ul class="detail-list">
+                  <li>Говорить спокойно, уважительно и короткими фразами.</li>
+                  <li>Оставлять возможность просто наблюдать, не участвуя активно.</li>
+                  <li>Использовать крупный реквизит и понятные визуальные образы.</li>
+                  <li>Поддерживать атмосферу аплодисментами и мягкой благодарностью.</li>
+                </ul>
+              </div>
+              <div class="recommend-card recommend-card-alert">
+                <strong>Чего избегать</strong>
+                <ul class="detail-list">
+                  <li>Детских интонаций и навязчивого “обязательного участия”.</li>
+                  <li>Слишком громкой музыки и резких смен активности.</li>
+                  <li>Длинных реплик, викторин на память и сложных правил.</li>
+                  <li>Соревновательного формата с победителями и проигравшими.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="section feedback-section" id="feedback">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Обратная связь</p>
+          <h2>Комментарии участников, сотрудников и пожилых гостей</h2>
+        </div>
+
+        <div class="feedback-grid">
+          <article class="quote-card reveal">
+            <div class="quote-role">Комментарий участника команды (Попов Леонид)</div>
+            <p>«Для меня этот проект стал опытом настоящего участия: я увидел, как простое внимание, разговор и готовность быть рядом могут подарить людям радость и ощущение тепла.»</p>
+          </article>
+
+          <article class="quote-card reveal">
+            <div class="quote-role">Комментарий Веры Александровны</div>
+            <p>«Выражаем огромную благодарность девочкам и мальчикам!!! Всегда рады вам, ждём в гости!»</p>
+          </article>
+
+          <article class="quote-card reveal">
+            <div class="quote-role">Комментарии пожилых участников</div>
+            <p>«Очень приятно было посмотреть на молодых ребят: столько энергии, улыбок и доброты. Спасибо, что приехали и подарили нам такой тёплый день.»</p>
+          </article>
+        </div>
+
+        <article class="panel feedback-form-panel reveal">
+          <div class="panel-label">Форма для обратной связи</div>
+          <div class="feedback-form-intro">
+            <p>
+              Форму можно использовать для вопросов, отзывов, предложений о партнерстве и желании присоединиться
+              к следующим выездам.
+            </p>
+          </div>
+          <form class="feedback-form" id="feedback-form">
+            <label>
+              Имя
+              <input type="text" name="name" placeholder="Как к вам обращаться">
+            </label>
+            <label>
+              Контакт
+              <input type="text" name="contact" placeholder="Почта, VK или Telegram">
+            </label>
+            <label>
+              Сообщение
+              <textarea name="message" rows="5" placeholder="Оставьте отзыв, вопрос или предложение"></textarea>
+            </label>
+            <button class="button button-primary" type="submit">Открыть письмо для отправки</button>
+          </form>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer-compact reveal" aria-label="Почта проекта">
+      <a class="site-mail-link" href="mailto:vremya.vmeste00@mail.ru">vremya.vmeste00@mail.ru</a>
+    </footer>
+
+    <button class="to-top" id="to-top" type="button" aria-label="Наверх">Наверх</button>
+  </div>
+
+  <dialog class="gallery-modal" id="gallery-modal">
+    <div class="gallery-modal-box">
+      <button class="modal-close" type="button" aria-label="Закрыть окно">Закрыть</button>
+      <div class="modal-preview" id="modal-preview"></div>
+      <div class="modal-copy">
+        <p class="eyebrow">Материал галереи</p>
+        <h3 id="modal-title">Материал</h3>
+        <p id="modal-description">
+          После добавления реальных файлов этот просмотр можно использовать как мини-архив поездки.
+        </p>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
